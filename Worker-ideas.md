@@ -1,1 +1,2 @@
 - [ ] send alert message when maintanance mode is ON
+- [ ] send message when Contao version was updated (depends on execution of `monitoring-scan-client-worker-update-contao-version`)
